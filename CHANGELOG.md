@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.6] - 03 December 2026
+### Fixed
+- Remove the redundant full-width setting for the City field in the US address layout.
+
 ## [1.0.5] - 30 October 2026
 ### Fixed
 - Apply ZIP code mask only to the postcode field
